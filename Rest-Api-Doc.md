@@ -1,6 +1,4 @@
-# Rest Api User Manual:
-
-## User Rest Api:
+# User Rest Api
 
 The User Rest Api is used to administrate users. By using it you can do the following action on the corresponding site:
 
@@ -114,7 +112,7 @@ You will then receive that kind of response:
 }
 ```
 
-##2. Pokemon Rest Api:
+# Pokemon Rest Api
 
 The Pokemon Rest Api allow the customer to make CRUD operations on pokemons stored in the database.
 
