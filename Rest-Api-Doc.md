@@ -1,12 +1,6 @@
-# User Rest Api
+# Users Endpoint
 
-The User Rest Api is used to administrate users. By using it you can do the following action on the corresponding site:
-
-1. Add user
-2. Update password of a particular user
-3. Update informations of a particular user
-4. Show informations of all users
-5. Show informations of a particular user
+The Users Endpoint is used to administrate users.
 
 ### Add user
 
@@ -112,15 +106,9 @@ You will then receive that kind of response:
 }
 ```
 
-# Pokemon Rest Api
+# Pokemons Endpoint
 
-The Pokemon Rest Api allow the customer to make CRUD operations on pokemons stored in the database.
-
-1. Create a pokemon
-2. Show informations of all pokemons
-3. Show information of a particular pokemon
-4. Update a particular pokemon
-5. Delete a particular pokemon
+The Pokemons Endpoint allows the customer to make CRUD operations on pokemons stored in the database.
 
 ### Create a pokemon
 
